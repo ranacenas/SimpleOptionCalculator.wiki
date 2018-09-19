@@ -22,6 +22,23 @@ Example
     4.0  contract(s). Profit $ 252.10  buy cost: $ 713.95 Sell Cost: $ 966.05
     10.0  contract(s). Profit $ 660.10  buy cost: $ 1769.95 Sell Cost: $ 2430.05
 
+### PP = Profit Predictor 
+
+Enter "pp" when prompted to use this calculator. The purpose of this is to display the price to sell the option to make a profit set in the `profit_goals` variable. It will ask the price of the option, how much you would want to make, and the number of contracts you plan to buy/own. Once executed, it will display the cost of the trade, the price to break even, the profit, and the price to sell the option.
+
+Example
+
+    enter pd or pp pp
+    What is the price of the trade 1.75
+    How much money do you want to make? 500
+    How many contracts? 3
+    The cost of this trade is $ 537.95
+    To break even, sell at this price $ 1.836
+    Sell at $ 3.50 to make $ 500
+    Sell at $ 2.00 to make $ 50
+    Sell at $ 2.17 to make $ 100
+    Sell at $ 2.34 to make $ 150
+    Sell at $ 2.50 to make $ 200
 
 # Settings
 The only variables that can be changed in this program are `com_base`, `com_per`, `numcon_pd`, and `profit_goals`
