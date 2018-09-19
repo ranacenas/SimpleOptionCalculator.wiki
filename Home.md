@@ -7,5 +7,4 @@ The current default settings in this program are `com_base`, `com_per`, `numcon_
 
 **`numcon_pd`** is a list of numbers that represent the number of contracts in a scenario. So, if you are wondering how much an option trade would cost you and by how much a profit/loss would be depending on the amount of contracts you buy, the program will display and calculate it for you.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/TrlrZ12"><a href="//imgur.com/TrlrZ12"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-
+![test](https://imgur.com/a/TrlrZ12)
